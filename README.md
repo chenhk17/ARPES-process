@@ -31,7 +31,7 @@ These codes are designed for 2D cut data:
 
 These codes are designed for 3D map data:
 1. flattenEF_arpes_gui (flattenEF_arpes_fermi_fit): Flattens map data based on EF fitting results.
-2. FixGridRemove_new_map: Removes grid-like intensity artifacts for the map based on one cut's grid pattern.
+2. FixGridRemove_new_map_new: Removes grid-like intensity artifacts for the map based on one cut's grid pattern.
 3. take_EDC_MDC_frommap: Has four options inside: Taking EDC or MDC, and plotting in 2D stack or 3D waterfall manner. This is used to visualize band revolution with dosing/aging. You need to input dataname in the code.
 
 
