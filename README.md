@@ -21,18 +21,18 @@ In most cases, you just type the function name in MATLAB command line to open th
 For the FixGridRemove_new series, you need to type FixGridRemove_something (your_data_name) to run.
 
 These codes are designed for 2D cut data:
-_EDCfitgui.zip: Fits selected energy distribution curve (EDC) with pseudo-Voigt function to account for both resolution (Gaussian) and quasiparticle finite lifetime (Lorentzian), optionally deducts Shirley background and divides resolution convolved Fermi-Dirac distribution (RC-FDD).
-_MDCfitgui.zip: Fits selected momentum distribution curve (MDC) with pseudo-Voigt function to account for both resolution (Gaussian) and quasiparticle finite lifetime (Lorentzian).
-take_EDC_gui: Takes EDC and optionally fits with FDD.
-flattenEF_2D_gui (flattenEF_2D_fermi_fit): Takes EDC and fits with FDD, applys the fit result to another data. Useful for flatten sample Fermi energy (EF) according to gold reference data.
-despike2D_GUI: Removes intensity artifacts in user-selected regions.
-FixGridRemove_new: Removes grid-like intensity artifacts.
-take_EDC_MDC: Has three blocks inside: Taking EDC or MDC, plus normalizing with MDC. You need to input dataname in the code.
+1. _EDCfitgui.zip: Fits selected energy distribution curve (EDC) with pseudo-Voigt function to account for both resolution (Gaussian) and quasiparticle finite lifetime (Lorentzian), optionally deducts Shirley background and divides resolution convolved Fermi-Dirac distribution (RC-FDD).
+2. _MDCfitgui.zip: Fits selected momentum distribution curve (MDC) with pseudo-Voigt function to account for both resolution (Gaussian) and quasiparticle finite lifetime (Lorentzian).
+3. take_EDC_gui: Takes EDC and optionally fits with FDD.
+4. flattenEF_2D_gui (flattenEF_2D_fermi_fit): Takes EDC and fits with FDD, applys the fit result to another data. Useful for flatten sample Fermi energy (EF) according to gold reference data.
+5. despike2D_GUI: Removes intensity artifacts in user-selected regions.
+6. FixGridRemove_new: Removes grid-like intensity artifacts.
+7. take_EDC_MDC: Has three blocks inside: Taking EDC or MDC, plus normalizing with MDC. You need to input dataname in the code.
 
 These codes are designed for 3D map data:
-flattenEF_arpes_gui (flattenEF_arpes_fermi_fit): Flattens map data based on EF fitting results.
-FixGridRemove_new_map: Removes grid-like intensity artifacts for the map based on one cut's grid pattern.
-take_EDC_MDC_frommap: Has four options inside: Taking EDC or MDC, and plotting in 2D stack or 3D waterfall manner. This is used to visualize band revolution with dosing/aging. You need to input dataname in the code.
+1. flattenEF_arpes_gui (flattenEF_arpes_fermi_fit): Flattens map data based on EF fitting results.
+2. FixGridRemove_new_map: Removes grid-like intensity artifacts for the map based on one cut's grid pattern.
+3. take_EDC_MDC_frommap: Has four options inside: Taking EDC or MDC, and plotting in 2D stack or 3D waterfall manner. This is used to visualize band revolution with dosing/aging. You need to input dataname in the code.
 
 
 
