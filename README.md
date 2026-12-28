@@ -1,4 +1,6 @@
-Hello! Here are the MATLAB codes that is useful when analysing angle-resolved photoemission spectroscopy (ARPES) data.
+Welcome! 
+
+Here are the MATLAB codes that is useful when analysing angle-resolved photoemission spectroscopy (ARPES) data.
 I developed them with the help of ChatGPT, and some are based on my seniors' work (FixGridRemove_new) and Prof. Hugo Dil's group work (EDC/MDC fitting procedures).
 The codes are designed for specific needs. For a comprehensive standard procedure, I would refer you to my colleague's code: Calvin-Phys.
 
