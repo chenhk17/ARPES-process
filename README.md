@@ -30,6 +30,7 @@ These codes are designed for 2D cut data:
 5. despike2D_GUI: Removes intensity artifacts in user-selected regions.
 6. FixGridRemove_new: Removes grid-like intensity artifacts.
 7. take_EDC_MDC: Has three blocks inside: Taking EDC or MDC, plus normalizing with MDC. You need to input dataname in the code.
+8. smooth_derivative_gui: Smooths data with different methods and does 2nd derivative.
 
 These codes are designed for 3D map data:
 1. flattenEF_arpes_gui (flattenEF_arpes_fermi_fit): Flattens map data based on EF fitting results.
